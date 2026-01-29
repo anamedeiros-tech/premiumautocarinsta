@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="pt-pt">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard Premium Car Auto - Estratégia Instagram</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap');
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #000000; /* Preto total */
+            color: #f8fafc;
+        }
+
+        .card {
+            background: #111111; /* Cinza muito escuro */
+            border: 1px solid #222222;
+            border-radius: 12px;
+            transition: transform 0.2s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+        }
+
+        .accent-orange { color: #f97316; } /* Laranja */
+        .bg-accent-orange { background-color: #f97316; }
+        
+        .calendar-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+            gap: 12px;
+        }
+
+        .step-number {
+            width: 32px;
+            height: 32px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 50%;
+            background: #f97316; /* Laranja */
+            font-weight: bold;
+            margin-right: 12px;
+            color: #000;
+        }
+
+        .copy-box {
+            background: #050505;
+            border-left: 4px solid #f97316;
+            padding: 1rem;
+            font-family: monospace;
+            font-size: 0.85rem;
+        }
+
+        .strategy-pill {
+            @apply px-3 py-1 rounded-full text-[10px] font-bold uppercase tracking-wider;
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+
+    <div class="max-w-7xl mx-auto">
+        <!-- Cabeçalho -->
+        <header class="flex flex-col md:flex-row justify-between items-center mb-10 gap-4 text-center md:text-left">
+            <div>
+                <h1 class="text-3xl font-bold uppercase tracking-tight">Premium <span class="accent-orange">Car Auto</span></h1>
+            </div>
+            <div class="flex flex-wrap justify-center md:justify-end gap-3">
+                <div class="text-center px-4 py-2 bg-zinc-900 rounded-lg border-l-4 border-orange-500">
+                    <span class="block text-[10px] text-zinc-500 uppercase tracking-widest">Frequência</span>
+                    <span class="font-bold text-sm">4-5 Stories / Dia</span>
+                </div>
+                <div class="text-center px-4 py-2 bg-zinc-900 rounded-lg border-l-4 border-emerald-500">
+                    <span class="block text-[10px] text-zinc-500 uppercase tracking-widest text-emerald-500">Tráfego Pago</span>
+                    <span class="font-bold text-sm">02/02 • 11h</span>
+                </div>
+                <div class="text-center px-4 py-2 bg-zinc-900 rounded-lg border-l-4 border-orange-600">
+                    <span class="block text-[10px] text-zinc-500 uppercase tracking-widest text-orange-500">Envio: Alto Valor/Prova</span>
+                    <span class="font-bold text-sm text-orange-400">Até 04/02</span>
+                </div>
+                <div class="text-center px-4 py-2 bg-zinc-900 rounded-lg border-l-4 border-zinc-100">
+                    <span class="block text-[10px] text-zinc-500 uppercase tracking-widest text-zinc-300">Alterar Link/Bio</span>
+                    <span class="font-bold text-sm text-zinc-100">04/02 • 10h</span>
+                </div>
+                <div class="text-center px-4 py-2 bg-zinc-900 rounded-lg border-l-4 border-blue-500">
+                    <span class="block text-[10px] text-zinc-500 uppercase tracking-widest text-blue-500">Edição</span>
+                    <span class="font-bold text-sm text-blue-400">06/02 • 14h</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Grelha Principal -->
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-8">
+            
+            <!-- Conteúdo Principal (Esquerda/Centro) -->
+            <div class="lg:col-span-2 space-y-6">
+                
+                <!-- ESTRATÉGIA DE CONTEÚDO -->
+                <div class="card p-6 border-t-4 border-orange-500">
+                    <div class="flex flex-col md:flex-row md:items-center justify-between mb-6 gap-4">
+                        <div class="flex items-center">
+                            <i class="fas fa-bullseye accent-orange text-2xl mr-3"></i>
+                            <h2 class="text-xl font-bold uppercase tracking-wide">Estratégia de Conteúdo</h2>
+                        </div>
+                        <div class="bg-zinc-900 px-4 py-2 rounded-lg border border-zinc-800">
+                            <p class="text-[10px] text-zinc-500 uppercase font-bold">Meta Principal</p>
+                            <p class="text-sm font-medium text-orange-400">Conexão, Desejo e Agendamentos</p>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <!-- Oportunidade Única -->
+                        <div class="bg-zinc-900/40 p-4 rounded-lg border border-zinc-800/50">
+                            <span class="strategy-pill bg-orange-500/20 text-orange-500 mb-2 inline-block">Oportunidade Única</span>
+                            <p class="text-xs text-zinc-400 mb-3 leading-relaxed font-light">Foco em exclusividades como baixa km, raridades e bónus.</p>
+                            <ul class="text-[11px] text-zinc-500 space-y-1">
+                                <li class="flex items-center"><i class="fas fa-bolt mr-2 text-orange-500"></i> Gatilho: Escassez</li>
+                            </ul>
+                        </div>
+
+                        <!-- Prova Social -->
+                        <div class="bg-zinc-900/40 p-4 rounded-lg border border-zinc-800/50 shadow-inner shadow-orange-500/10">
+                            <span class="strategy-pill bg-yellow-500/10 text-yellow-500 mb-2 inline-block">Prova Social</span>
+                            <p class="text-xs text-zinc-400 mb-1 leading-relaxed font-light">Confiança através de depoimentos de clientes satisfeitos.</p>
+                            <p class="text-[10px] text-orange-500 font-bold uppercase mb-2">Enviar até 04/02</p>
+                            <ul class="text-[11px] text-zinc-500 space-y-1">
+                                <li class="flex items-center"><i class="fas fa-video mr-2 text-yellow-500"></i> Vídeos ou Avaliações</li>
+                            </ul>
+                        </div>
+
+                        <!-- Alto Valor -->
+                        <div class="bg-zinc-900/40 p-4 rounded-lg border border-zinc-800/50 shadow-inner shadow-orange-500/10">
+                            <span class="strategy-pill bg-blue-500/10 text-blue-400 mb-2 inline-block">Alto Valor</span>
+                            <p class="text-xs text-zinc-400 mb-1 leading-relaxed font-light">Educar para gerar autoridade e confiança no negócio.</p>
+                            <p class="text-[10px] text-orange-500 font-bold uppercase mb-2">Enviar até 04/02</p>
+                            <ul class="text-[11px] text-zinc-500 space-y-1">
+                                <li class="fas fa-lightbulb mr-2 text-blue-400"></i> Dicas e Bastidores</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Secção de Vídeos (Roteiro) -->
+                <div class="card p-6">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-film accent-orange text-2xl mr-3"></i>
+                        <h2 class="text-xl font-bold uppercase tracking-wide">Roteiro de Vídeo (3 Passos)</h2>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-3 gap-4">
+                        <div class="bg-zinc-900/40 p-4 rounded-lg border border-zinc-800">
+                            <div class="flex items-center mb-2">
+                                <span class="step-number">1</span>
+                                <span class="font-bold text-orange-500 uppercase text-[10px]">O Gancho</span>
+                            </div>
+                            <p class="text-sm text-zinc-400 font-light">Foque no "Você". Ex: "Você que procura conforto..."</p>
+                        </div>
+                        <div class="bg-zinc-900/40 p-4 rounded-lg border border-zinc-800">
+                            <div class="flex items-center mb-2">
+                                <span class="step-number">2</span>
+                                <span class="font-bold text-orange-500 uppercase text-[10px]">Apresentação</span>
+                            </div>
+                            <p class="text-sm text-zinc-400 font-light">Benefícios e qualidades. <strong>Sem preço no vídeo!</strong></p>
+                        </div>
+                        <div class="bg-zinc-900/40 p-4 rounded-lg border border-zinc-800">
+                            <div class="flex items-center mb-2">
+                                <span class="step-number">3</span>
+                                <span class="font-bold text-orange-500 uppercase text-[10px]">CTA</span>
+                            </div>
+                            <p class="text-sm text-zinc-400 font-light">Chamada clara: agendamento ou comentário.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Banco de Ideias: Stories -->
+                <div class="card p-6">
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-comments text-orange-500 text-2xl mr-3"></i>
+                        <h2 class="text-xl font-bold uppercase tracking-wide">Banco de Engajamento</h2>
+                    </div>
+                    
+                    <div class="grid md:grid-cols-2 gap-4">
+                        <div class="space-y-4 text-sm">
+                            <div class="border-b border-zinc-800 pb-2">
+                                <p class="font-bold text-orange-400 flex items-center uppercase text-xs"><i class="fas fa-search-plus mr-2"></i> Conhecer o Público</p>
+                                <ul class="text-[11px] text-zinc-500 mt-1 list-disc ml-4 font-light">
+                                    <li>Melhor carro que já teve?</li>
+                                    <li>Conforto, desempenho ou economia?</li>
+                                    <li>Automático ou manual?</li>
+                                </ul>
+                            </div>
+                            <div class="border-b border-zinc-800 pb-2">
+                                <p class="font-bold text-orange-400 flex items-center uppercase text-xs"><i class="fas fa-shopping-cart mr-2"></i> Venda</p>
+                                <ul class="text-[11px] text-zinc-500 mt-1 list-disc ml-4 font-light">
+                                    <li>Pensando em trocar em 2025?</li>
+                                    <li>Dúvida sobre financiamento ou troca?</li>
+                                    <li>O que te trava hoje na troca?</li>
+                                </ul>
+                            </div>
+                        </div>
+                        <div class="space-y-4 text-sm">
+                            <div class="border-b border-zinc-800 pb-2">
+                                <p class="font-bold text-orange-400 flex items-center uppercase text-xs"><i class="fas fa-heart mr-2"></i> Vínculo</p>
+                                <ul class="text-[11px] text-zinc-500 mt-1 list-disc ml-4 font-light">
+                                    <li>Lembrança especial com carro?</li>
+                                    <li>Sensação da primeira vez ao dirigir?</li>
+                                    <li>Quem te ensinou a dirigir?</li>
+                                </ul>
+                            </div>
+                            <div class="border-b border-zinc-800 pb-2">
+                                <p class="font-bold text-orange-400 flex items-center uppercase text-xs"><i class="fas fa-laugh mr-2"></i> Leve</p>
+                                <ul class="text-[11px] text-zinc-500 mt-1 list-disc ml-4 font-light">
+                                    <li>Se o seu carro falasse de si?</li>
+                                    <li>Música para a playlist?</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Exemplo de Legenda -->
+                <div class="card p-6">
+                    <div class="flex items-center mb-4">
+                        <i class="fas fa-pen-nib text-orange-500 text-2xl mr-3"></i>
+                        <h2 class="text-xl font-bold uppercase tracking-wide">Modelos de Legenda (Copy)</h2>
+                    </div>
+                    <div class="copy-box leading-relaxed border-orange-500">
+                        <p class="text-orange-500 font-bold tracking-widest">🔥 OPORTUNIDADE RARA!</p>
+                        <p class="text-zinc-300 font-light">Fiat Cronos Drive 1.3 2024/2025, único dono, apenas 13 mil km e garantia de fábrica! Carro novo de verdade, já disponível na Premium Car Auto! 🚘✨</p>
+                        <br>
+                        <p class="text-zinc-300">💳 Facilidade total pra você sair dirigindo HOJE.</p>
+                        <p class="text-zinc-300 font-bold">Quer saber mais? Digite QUERO nos comentários! 🚀</p>
+                        <br>
+                        <p class="text-[10px] text-zinc-500 uppercase tracking-widest">📍 Premium Car Auto • 📲 Link no Perfil</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Informação Lateral (Direita) -->
+            <div class="space-y-6">
+                <!-- Otimização Bio -->
+                <div class="card p-6 border-l-4 border-orange-500 bg-zinc-900/20">
+                    <h3 class="font-bold mb-4 flex items-center uppercase text-xs tracking-widest">
+                        <i class="fas fa-id-badge mr-2 accent-orange"></i> Check-list Perfil
+                    </h3>
+                    <ul class="text-xs space-y-3 font-light text-zinc-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-orange-500 mt-1 mr-2"></i>
+                            <span><strong>Bio:</strong> Destacar 15+ anos de experiência.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-orange-500 mt-1 mr-2"></i>
+                            <span><strong>Link:</strong> WhatsApp direto no perfil.</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check-circle text-orange-500 mt-1 mr-2"></i>
+                            <span><strong>Logo:</strong> Versão circular e limpa.</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Perfil dos Vendedores -->
+                <div class="card p-6 border-l-4 border-zinc-700 bg-zinc-900/20">
+                    <h3 class="font-bold mb-4 flex items-center uppercase text-xs tracking-widest">
+                        <i class="fas fa-users-cog mr-2 accent-orange"></i> Postura Vendedores
+                    </h3>
+                    <div class="text-[11px] space-y-4">
+                        <div class="p-3 bg-red-900/10 border border-red-900/20 rounded-lg">
+                            <p class="font-bold text-red-500 mb-1 uppercase text-[10px]">Proibido:</p>
+                            <p class="text-zinc-500 italic">Política, festas excessivas ou conteúdos que firam a imagem da loja.</p>
+                        </div>
+                        <p class="text-zinc-600 font-light italic">Dica: Perfil profissional separado se quiser liberdade total no pessoal.</p>
+                    </div>
+                </div>
+
+                <!-- Calendário Rápido -->
+                <div class="card p-6">
+                    <h3 class="font-bold mb-4 flex items-center uppercase text-xs tracking-widest">
+                        <i class="fas fa-calendar-check mr-2 accent-orange"></i> Calendário
+                    </h3>
+                    <div class="space-y-2 text-[10px] uppercase font-bold tracking-tighter">
+                        <div class="flex justify-between border-b border-zinc-800 pb-1"><span>SEG</span> <span class="text-orange-500 text-right">Comprador</span></div>
+                        <div class="flex justify-between border-b border-zinc-800 pb-1"><span>TER</span> <span class="text-zinc-500 text-right">Dicas Valor</span></div>
+                        <div class="flex justify-between border-b border-zinc-800 pb-1"><span>QUA</span> <span class="text-zinc-500 text-right">Carrossel</span></div>
+                        <div class="flex justify-between border-b border-zinc-800 pb-1"><span>QUI</span> <span class="text-orange-500 text-right">Prova Social</span></div>
+                        <div class="flex justify-between border-b border-zinc-800 pb-1"><span>SEX</span> <span class="text-orange-600 text-right">Oportunidade</span></div>
+                        <div class="flex justify-between border-b border-zinc-800 pb-1"><span>SÁB</span> <span class="text-zinc-400 text-right">Live Insta</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Rodapé / Checklist Final -->
+        <div class="card p-6 border-t-2 border-zinc-800">
+            <h2 class="text-xl font-bold mb-4 uppercase tracking-wide">Execução & Agendamentos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="space-y-3">
+                    <div class="flex items-center text-zinc-600 italic">
+                        <i class="fas fa-check-square mr-2 text-orange-500/50"></i>
+                        <span class="text-sm line-through">Links e Bio Alterados (Fase 1)</span>
+                    </div>
+                    <div class="flex items-center border-l-2 border-emerald-500 pl-3">
+                        <input type="checkbox" class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 text-emerald-500 focus:ring-emerald-500">
+                        <span class="ml-2 text-sm font-semibold italic text-emerald-500 uppercase text-[10px]">Tráfego Pago • 02/02 às 11h</span>
+                    </div>
+                    <div class="flex items-center border-l-2 border-zinc-100 pl-3">
+                        <input type="checkbox" class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 text-zinc-100 focus:ring-zinc-100">
+                        <span class="ml-2 text-sm font-semibold italic text-zinc-100 uppercase text-[10px]">Alteração Link e Bio • <span class="underline">04/02 às 10h</span></span>
+                    </div>
+                </div>
+                <div class="space-y-3">
+                    <div class="flex items-center border-l-2 border-orange-500 pl-3">
+                        <input type="checkbox" class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 text-orange-500 focus:ring-orange-500">
+                        <span class="ml-2 text-sm font-semibold italic text-orange-500 uppercase text-[10px]">Envio: Alto Valor + Prova Social • <span class="underline">Até 04/02</span></span>
+                    </div>
+                    <div class="flex items-center border-l-2 border-blue-500 pl-3">
+                        <input type="checkbox" class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 text-blue-500 focus:ring-blue-500">
+                        <span class="ml-2 text-sm font-semibold text-blue-400 uppercase text-[10px]">Treino Edição • 06/02 às 14h</span>
+                    </div>
+                    <div class="flex items-center">
+                        <input type="checkbox" class="w-4 h-4 rounded border-zinc-800 bg-zinc-950 text-orange-500 focus:ring-orange-500">
+                        <span class="ml-2 text-sm text-zinc-400">Destaque de "Feedback"</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer class="mt-8 text-center text-zinc-600 text-[10px] uppercase tracking-[0.2em]">
+            <p>Premium Car Auto &bull; Digital Strategy 2026</p>
+        </footer>
+    </div>
+
+</body>
+</html>
